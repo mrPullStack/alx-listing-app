@@ -157,7 +157,7 @@ export default function Home(){
         guests: 8,
         beds: 4,
         baths: 4,
-        image: "/assets/villa1.jpg",
+        image: "/assets/image2.png",
         badge: "60% Off"
     },
 ];
