@@ -6,15 +6,15 @@ import { CURRENCY, DEFAULT_IMAGE_PATH } from '../../constants';
 export default function Card({
     title,
     location,
-    pricePerNight,
-    imageUrl,
+    price,
+    image,
     rating,
     beds,
     baths,
     actionLabel = 'Details',
     onActionClick,
     }: CardProps) {
-    const img = imageUrl || DEFAULT_IMAGE_PATH;
+    const img = image || DEFAULT_IMAGE_PATH;
 
     return (
         <article className="overflow-hidden rounded-2xl border bg-white shadow-sm transition-shadow hover:shadow-md">
@@ -46,9 +46,9 @@ export default function Card({
             </div>
 
             <div className="flex items-center justify-between pt-2">
-            {typeof pricePerNight === 'number' ? (
+            {typeof price === 'number' ? (
                 <p className="text-base font-semibold text-gray-900">
-                {CURRENCY} {pricePerNight} <span className="text-sm font-normal text-gray-600">/ night</span>
+                {CURRENCY} {price} <span className="text-sm font-normal text-gray-600">/ night</span>
                 </p>
             ) : <span />}
 

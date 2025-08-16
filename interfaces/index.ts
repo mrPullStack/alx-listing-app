@@ -12,8 +12,8 @@ export interface ButtonProps {
 export interface CardProps {
     title: string;
     location?: string;
-    pricePerNight?: number;
-    imageUrl?: string;      // e.g. '/assets/property-1.jpg'
+    price?: string;
+    image?: string;      // e.g. '/assets/property-1.jpg'
     rating?: number;        // 0 - 5
     beds?: number;
     baths?: number;
